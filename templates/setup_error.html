@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Setup needed - CaseNotes Insights</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>⚙️ Setup needed</h1>
+    <div class="alert">{{ error }}</div>
+    <ol>
+      <li>Copy <code>.env.example</code> to <code>.env</code> and add your OpenAI API key.</li>
+      <li>Run <code>python ingest.py</code> once to build the vector store.</li>
+      <li>Restart <code>python app.py</code> and refresh this page.</li>
+    </ol>
+  </div>
+</body>
+</html>

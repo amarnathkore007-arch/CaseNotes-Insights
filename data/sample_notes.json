@@ -1,0 +1,60 @@
+[
+  {
+    "patient_id": "P001",
+    "patient_name": "Riya Sharma",
+    "visits": [
+      {
+        "date": "2026-01-05",
+        "note": "Patient presented for routine follow-up on generalized anxiety. Reports mild improvement with current CBT exercises. Sleep still disrupted 2-3 nights/week. Compliant with medication. No missed doses reported."
+      },
+      {
+        "date": "2026-02-02",
+        "note": "Patient reports increased work stress. Expressed frustration about long wait times for appointments. Mentioned she is 'not sure this is helping as fast as I hoped.' Continued same treatment plan, discussed adjusting session frequency."
+      },
+      {
+        "date": "2026-03-01",
+        "note": "Patient missed scheduled appointment without cancellation. Called to reschedule two weeks later. When seen, reported feeling 'a bit better on her own' and questioned whether ongoing sessions were necessary."
+      },
+      {
+        "date": "2026-04-10",
+        "note": "Patient attended session, reengaged well. Discussed her earlier hesitation about continuing care. Agreed to reduced session frequency (biweekly) as a middle ground. Mood stable, anxiety symptoms manageable."
+      }
+    ]
+  },
+  {
+    "patient_id": "P002",
+    "patient_name": "Daniel Fernandes",
+    "visits": [
+      {
+        "date": "2026-01-12",
+        "note": "Initial intake for chronic lower back pain management. Patient reports pain level 6/10, worse in mornings. Referred to physical therapy. Discussed pain management plan and set expectations for follow-up in 4 weeks."
+      },
+      {
+        "date": "2026-02-09",
+        "note": "Patient reports minimal improvement despite physical therapy attendance. Expressed some skepticism about whether physical therapy alone will help. Pain level unchanged at 6/10. Discussed imaging options."
+      },
+      {
+        "date": "2026-03-15",
+        "note": "Patient did not attend physical therapy sessions as recommended, citing cost concerns. Reports pain has worsened to 7/10. Discussed financial assistance options and alternative lower-cost interventions."
+      }
+    ]
+  },
+  {
+    "patient_id": "P003",
+    "patient_name": "Ananya Iyer",
+    "visits": [
+      {
+        "date": "2026-01-20",
+        "note": "Follow-up for Type 2 diabetes management. HbA1c improved from last visit. Patient reports good adherence to diet plan and medication. No concerns raised. Continues current treatment."
+      },
+      {
+        "date": "2026-02-18",
+        "note": "Routine follow-up. Patient doing well overall, minor concern about occasional forgetfulness with evening medication dose. Provided pill organizer recommendation. No other issues reported."
+      },
+      {
+        "date": "2026-03-20",
+        "note": "Patient attended full visit, reports consistent adherence since using pill organizer. HbA1c stable. Expressed satisfaction with care team responsiveness. No indicators of disengagement."
+      }
+    ]
+  }
+]

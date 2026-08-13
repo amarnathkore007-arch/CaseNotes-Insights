@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CaseNotes Insights</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <h1>🩺 CaseNotes Insights</h1>
+    <p class="subtitle">AI-assisted review of patient case notes — concerns &amp; continuation risk</p>
+
+    {% if error %}
+      <div class="alert">{{ error }}</div>
+    {% endif %}
+
+    <form method="POST" action="/query" class="query-form">
+      <label for="patient_id">Patient</label>
+      <select name="patient_id" id="patient_id" required>
+        <option value="">-- Select a patient --</option>
+        {% for p in patients %}
+          <option value="{{ p.patient_id }}">{{ p.patient_name }} ({{ p.patient_id }})</option>
+        {% endfor %}
+      </select>
+
+      <label for="question">Question</label>
+      <input
+        type="text"
+        name="question"
+        id="question"
+        placeholder="e.g. Has this patient shown any signs of disengaging from care?"
+        value="{{ question or '' }}"
+        required
+      />
+
+      <button type="submit">Get Insights</button>
+    </form>
+
+    {% if result %}
+      <div class="result">
+        <h2>Insights for {{ selected_patient }}</h2>
+        <div class="answer markdown-body">
+            {{ result.answer | safe }}
+        </div>
+        <details>
+          <summary>Source notes used ({{ result.sources|length }})</summary>
+          <ul class="sources">
+            {% for s in result.sources %}
+              <li><strong>{{ s.date }}</strong>: {{ s.note }}</li>
+            {% endfor %}
+          </ul>
+        </details>
+      </div>
+    {% endif %}
+
+    <p class="disclaimer">
+      This is a decision-support demo using synthetic data. It does not provide
+      medical diagnoses and should never be used with real patient data without
+      proper HIPAA-compliant infrastructure and clinical oversight.
+    </p>
+  </div>
+</body>
+</html>
